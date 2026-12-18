@@ -1,7 +1,7 @@
 # Hierarchical novelty classification
 
 **Anthony Wang · COMS 4776, Neural Networks and Deep Learning · Fall 2026**
-[Experiment report](REPORT.md) · [Evaluation results](REPORT.md#511-baseline-max-softmax-thresholding-reported-on-group-b-2026-12-16)
+[Read the project report (PDF)](report.pdf)
 
 > [!IMPORTANT]
 > **TL;DR** · An unfamiliar dog breed and an unfamiliar kind of animal need different predictions. This model can label an image as a dog while rejecting its breed, or reject both labels. On the course leaderboard, the final model reached **91.98% superclass accuracy** and **91.59% subclass accuracy** across 11,180 images.
