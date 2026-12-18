@@ -1,0 +1,49 @@
+[project]
+name = "nndl"
+version = "0.1.0"
+description = "Open-set hierarchical classification with novelty detection (COMS 4776 NNDL project)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch>=2.5",
+    "torchvision>=0.20",
+    "numpy",
+    "pandas",
+    "pillow",
+    "scikit-learn",
+    "scipy",
+    "tqdm",
+    "pyyaml",
+    "wandb",
+    "open_clip_torch",
+    "timm",
+]
+
+[dependency-groups]
+dev = ["pytest", "ipykernel", "matplotlib"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nndl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "gpu: needs a CUDA GPU",
+    "data: needs the unzipped images in data/",
+    "net: downloads pretrained weights",
+    "slow: takes more than a few seconds",
+]
+
+# The GPU VM has NVIDIA driver 550 (CUDA 12.4); the default PyPI torch wheels need CUDA 13 (driver >= 580).
+# On Linux, take torch/torchvision from the PyTorch CUDA 12.6 index instead. macOS is unchanged.
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu126", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cu126", marker = "sys_platform == 'linux'" }]

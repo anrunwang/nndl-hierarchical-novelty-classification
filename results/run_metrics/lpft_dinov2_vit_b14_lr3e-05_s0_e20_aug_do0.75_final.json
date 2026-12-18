@@ -1,0 +1,78 @@
+{
+ "name": "lpft_dinov2_vit_b14_lr3e-05_s0_e20_aug_do0.75_final",
+ "config": {
+  "seed": 0,
+
+  "splits_hash": "ba9c5fab417615327e161860af14c494bbe8361b56f77fe99a43ba674b364f34",
+  "backbone": "dinov2_vit_b14",
+  "method": "lpft",
+  "backbone_lr": 3e-05,
+  "aug": true,
+  "dropout": 0.75,
+  "epochs": 20,
+  "space": "final",
+  "group": "final",
+  "batch_size": 64,
+  "workers": 6,
+  "resume": true,
+  "p_u_super": 0.002,
+  "p_u_sub": 0.3,
+  "limit": 0,
+  "no_wandb": false,
+  "head_lr_mult": 1.0,
+  "weight_decay": 0.05,
+  "warmup_epochs": 1,
+  "grad_clip": 1.0,
+  "amp": true,
+  "probe_weight_decay": 0.0001,
+  "n_train": 5658,
+  "n_classes": 87
+ },
+ "train_minutes": 12.336083535353342,
+ "final_holdout": {
+  "super_acc": 0.9285714285714286,
+  "sub_acc": 0.8,
+  "false_novel_super": 0.07142857142857142,
+  "false_novel_sub": 0.19206349206349208
+ },
+ "test_pu0.28": {
+  "csv": "outputs/submissions/lpft_dinov2_vit_b14_lr3e-05_s0_e20_aug_do0.75_final_pu0.28.csv",
+  "check": [],
+  "p_u_super": 0.28,
+  "p_u_sub": 0.5,
+  "tau0": 0.3993321374968604,
+  "holdout_super_acc": 0.9285714285714286,
+  "holdout_sub_acc": 0.8,
+  "holdout_false_novel_super": 0.07142857142857142,
+  "holdout_false_novel_sub": 0.19206349206349208,
+  "novel_super_share": 0.7706618962432916,
+  "novel_sub_share": 0.8219141323792487
+ },
+ "test_pu0.5": {
+  "csv": "outputs/submissions/lpft_dinov2_vit_b14_lr3e-05_s0_e20_aug_do0.75_final_pu0.5.csv",
+  "check": [],
+  "p_u_super": 0.5,
+  "p_u_sub": 0.5,
+  "tau0": 0.376674258613491,
+  "holdout_super_acc": 0.8841269841269841,
+  "holdout_sub_acc": 0.8,
+  "holdout_false_novel_super": 0.11587301587301588,
+  "holdout_false_novel_sub": 0.19206349206349208,
+  "novel_super_share": 0.7965116279069767,
+  "novel_sub_share": 0.8219141323792487
+ },
+ "test_tuned_pu0.002_sub0.3": {
+  "csv": "outputs/submissions/lpft_dinov2_vit_b14_lr3e-05_s0_e20_aug_do0.75_final_tuned_pu0.002_sub0.3.csv",
+  "check": [],
+  "p_u_super": 0.002,
+  "p_u_sub": 0.3,
+  "tau0": 0.6593827928628053,
+  "holdout_super_acc": 1.0,
+  "holdout_sub_acc": 0.8634920634920635,
+  "holdout_false_novel_super": 0.0,
+  "holdout_false_novel_sub": 0.12857142857142856,
+  "novel_super_share": 0.35474060822898035,
+  "novel_sub_share": 0.8016100178890877
+ },
+ "total_minutes": 15.741783408323924
+}

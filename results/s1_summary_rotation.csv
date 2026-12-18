@@ -1,0 +1,10 @@
+method,backbone,backbone_lr,epochs,auroc,auroc_msp,detection_rate,false_novel_rate
+probe,sup_vit_b16,-,-,0.997,0.999,1.000,0.084
+probe,clip_vit_b16,-,-,1.000,0.997,1.000,0.030
+probe,dinov2_vit_b14,-,-,1.000,1.000,1.000,0.049
+full,clip_vit_b16,3e-05,10,0.999,0.996,1.000,0.073
+full,dinov2_vit_b14,3e-05,10,1.000,1.000,1.000,0.116
+full,sup_vit_b16,3e-05,10,1.000,1.000,1.000,0.124
+lpft,clip_vit_b16,3e-05,10,1.000,0.990,1.000,0.024
+lpft,dinov2_vit_b14,3e-05,10,1.000,1.000,1.000,0.049
+lpft,sup_vit_b16,3e-05,10,0.998,0.999,1.000,0.097

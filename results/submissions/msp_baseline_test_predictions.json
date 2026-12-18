@@ -1,0 +1,39 @@
+{
+ "csv": "outputs/submissions/msp_baseline_test_predictions.csv",
+ "check": [],
+ "alpha_super": -16.0,
+ "alpha_sub": 0.2,
+ "tau0": 0.02019111851198474,
+ "tau_sub": {
+  "0": 6.886633900138328e-05,
+  "1": 0.00041897152616696793,
+  "2": 0.00010122356218120768
+ },
+ "head_reproduces_test_p_max_abs_diff": 0.0005297362804412842,
+ "holdout_all": {
+  "n": 630,
+  "super_acc": 1.0,
+  "sub_acc": 0.7984126984126985,
+  "false_novel_super": 0.0,
+  "false_novel_sub": 0.2015873015873016
+ },
+ "holdout_not_used_for_thresholds": {
+  "n": 348,
+  "super_acc": 1.0,
+  "sub_acc": 0.8017241379310345,
+  "false_novel_super": 0.0,
+  "false_novel_sub": 0.19827586206896552
+ },
+ "test_super_counts": {
+  "0": 2771,
+  "1": 2799,
+  "2": 1785,
+  "3": 3825
+ },
+ "test_novel_super_share": 0.342128801431127,
+ "test_novel_sub_share": 0.8195885509838998,
+ "agreement_with_current_submission": {
+  "super": 0.9517889087656529,
+  "sub": 0.9202146690518783
+ }
+}

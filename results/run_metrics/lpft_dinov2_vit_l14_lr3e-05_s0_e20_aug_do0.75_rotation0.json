@@ -1,0 +1,56 @@
+{
+ "name": "lpft_dinov2_vit_l14_lr3e-05_s0_e20_aug_do0.75_rotation0",
+ "config": {
+  "seed": 0,
+
+  "splits_hash": "ba9c5fab417615327e161860af14c494bbe8361b56f77fe99a43ba674b364f34",
+  "backbone": "dinov2_vit_l14",
+  "method": "lpft",
+  "backbone_lr": 3e-05,
+  "aug": true,
+  "dropout": 0.75,
+  "epochs": 20,
+  "space": "rotation:0",
+  "group": "vitl-final-rotation",
+  "batch_size": 64,
+  "workers": 6,
+  "resume": true,
+  "grad_checkpointing": false,
+  "p_u_super": null,
+  "p_u_sub": null,
+  "limit": 0,
+  "no_wandb": false,
+  "head_lr_mult": 1.0,
+  "weight_decay": 0.05,
+  "warmup_epochs": 1,
+  "grad_clip": 1.0,
+  "amp": true,
+  "probe_weight_decay": 0.0001,
+  "n_train": 3322,
+  "n_classes": 48
+ },
+ "train_minutes": 24.64234310388565,
+ "rotation": {
+  "0.28": {
+   "auroc": 1.0,
+   "detection_rate": 1.0,
+   "false_novel_rate": 0.008108108108108109,
+   "auroc_msp": 0.9999152666179693,
+   "seen_super_acc": 0.9918918918918919,
+   "seen_sub_acc": 0.9027027027027027,
+   "disagree_seen": 0.0,
+   "tau0": 0.4423654005453513
+  },
+  "0.5": {
+   "auroc": 1.0,
+   "detection_rate": 1.0,
+   "false_novel_rate": 0.01891891891891892,
+   "auroc_msp": 0.9999152666179693,
+   "seen_super_acc": 0.981081081081081,
+   "seen_sub_acc": 0.9027027027027027,
+   "disagree_seen": 0.0,
+   "tau0": 0.4239455030725764
+  }
+ },
+ "total_minutes": 28.094807573159535
+}

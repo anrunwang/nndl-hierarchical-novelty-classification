@@ -1,0 +1,40 @@
+# Dataset archives and extracted images (CSVs in data/ are tracked)
+*.zip
+data/train_images/
+data/test_images/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints and experiment logs
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+wandb/
+runs/
+lightning_logs/
+
+# Local outputs
+outputs/
+
+# Local competition inputs and generated sweep records
+data/train_data.csv
+data/example_test_predictions.csv
+results/threshold_sweep.csv
+results/threshold_sweep_cj.csv
+results/ae_sweep.csv
+.pytest_cache/
+.env.*

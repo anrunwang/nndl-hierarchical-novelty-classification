@@ -1,0 +1,28 @@
+Hierarchical novelty classification
+
+Shared the superclass aggregation and subclass mask across prediction, metrics and tuning. Callers retain their original floating-point precision for decisions and diagnostics.
+Shared the reconstruction scores, within-group argmax and strict threshold comparisons so the baseline and the C2AE apply the same label rules.
+Consolidated filename-to-label lookup to preserve requested ordering and repeated filenames across evaluation and tuning.
+Moved head checkpoint loading into the model package so both baseline runners can use it directly.
+Made the W&B entity configurable through the current account or WANDB_ENTITY.
+Included compressed report inputs so the generated tables can be checked without the full raw sweep exports.
+Kept training recipes, numerical settings, splits, submission schema, summary metrics and plotting code.
+Retained training and evaluation code from both development branches in one snapshot. Course handouts, the starter notebook, raw competition inputs, private experiment history, local environments and model weights are outside the release.
+
+Directory tree
+.
+├── README.md
+├── REPORT.md
+├── data/                   Class mappings and split manifest
+├── results/
+│   ├── artifact/           Results-page data
+│   ├── figures/            Report plots
+│   ├── run_metrics/        Per-run measurements
+│   ├── submissions/        Evaluated predictions
+│   └── *.csv, *.gz, *.json  Tables and report inputs
+├── scripts/                Training, sweeps, submission and report entry points
+├── src/nndl/               Models, data handling, calibration and evaluation
+├── tests/                  Unit, data and integration checks
+├── pyproject.toml
+├── uv.lock
+└── refactor_log.txt
