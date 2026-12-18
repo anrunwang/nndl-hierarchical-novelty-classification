@@ -42,7 +42,7 @@ uv run python scripts/run_finetune.py \
   --jitter 1 --gray 0.1 --p-u-super 0.001 --p-u-sub 0.4 --no-wandb
 ```
 
-The runner caches backbone features, trains the classifier, fits the novelty model and writes holdout metrics under `outputs/runs/`. The submission ending in `_tuned_pu0.001_sub0.4.csv` under `outputs/submissions/` uses the final thresholds. The report provides commands for the 72-class development split, held-out superclass rotations and threshold sweeps. [Experiment protocol](REPORT.md#2-task-and-data)
+The runner caches backbone features, trains the classifier, fits the novelty model and writes holdout metrics under `outputs/runs/`. The submission ending in `_tuned_pu0.001_sub0.4.csv` under `outputs/submissions/` uses the final thresholds. The report provides commands for the 72-class development split, held-out superclass rotations and threshold sweeps.
 
 ## Results
 
@@ -52,8 +52,4 @@ The runner caches backbone features, trains the classifier, fits the novelty mod
 | C2AE + EVT, final submission | **91.98%** | 91.59% | 74.25% | **96.27%** |
 | Max-softmax, same final classifier | 90.89% | 90.16% | 69.29% | 95.80% |
 
-Colour augmentation and the retuned thresholds improved superclass accuracy over the first submission. Known subclass accuracy fell by 3.24 percentage points. The max-softmax row isolates the choice of novelty scoring and calibration on the final classifier. [Run comparisons and per-group measurements](REPORT.md#511-baseline-max-softmax-thresholding-reported-on-group-b-2026-12-16)
-
-## Acknowledgments
-
-The final classifier uses DINOv2 features. The novelty detector adapts the class-conditioned autoencoder of Oza and Patel to those features. The experiment also compares CLIP and supervised ViT backbones. [Models and training](REPORT.md#3-models-and-training)
+Colour augmentation and the retuned thresholds improved superclass accuracy over the first submission. Known subclass accuracy fell by 3.24 percentage points. The max-softmax row isolates the choice of novelty scoring and calibration on the final classifier.
